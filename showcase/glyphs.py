@@ -2,6 +2,7 @@
 
 import json
 import sys
+from itertools import pairwise
 from pathlib import Path
 
 from fontTools.pens.recordingPen import DecomposingRecordingPen
@@ -16,7 +17,7 @@ for char in "0123456789.,%x×":
     value = []
     for op, args in pen.value:  # a TrueType curve may leave out the points between its handles
         if op == "qCurveTo" and len(args) > 2:
-            for a, b in zip(args[:-2], args[1:-1]):
+            for a, b in pairwise(args[:-1]):
                 value.append((op, (a, ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2))))
             args = args[-2:]
         value.append((op, args))
