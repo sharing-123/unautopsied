@@ -41,9 +41,9 @@ def _open(path):
 
 
 def _keep(frame, places, min_age):
-    keep = frame["age"].ge(min_age).fillna(False).to_numpy(bool) if min_age else np.ones(len(frame), bool)
+    keep = frame["age"].ge(min_age).to_numpy(bool) if min_age else np.ones(len(frame), bool)
     if places is not None:
-        keep &= frame["place"].isin(list(places)).to_numpy()
+        keep = keep & frame["place"].isin(list(places)).to_numpy(bool)
     return frame[keep]
 
 
