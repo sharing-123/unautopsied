@@ -49,9 +49,9 @@ class Comparison:
 
     def __str__(self):
         share = 100 * self.autopsied / max(self.autopsied + self.not_autopsied, 1)
+        known = f"{self.autopsied + self.not_autopsied:,}"
         lines = [
-            f"{', '.join(self.diagnosis)} in {self.autopsied + self.not_autopsied:,} deaths, "
-            f"{share:.1f}% autopsied, status unknown in {self.unknown_status:,}",
+            f"{', '.join(self.diagnosis)} in {known} deaths, {share:.1f}% autopsied, status unknown in {self.unknown_status:,}",
             f"  recorded after autopsy    {self.autopsied_with:>9,}  {100 * self.standardised_autopsied:.2f}% standardised",
             f"  recorded without autopsy  {self.not_autopsied_with:>9,}  {100 * self.standardised_not:.2f}%",
             f"  risk ratio {self.ratio.rr:.2f} (95% CI {self.ratio.low:.2f} to {self.ratio.high:.2f}), E-value {self.e_value:.1f}",
