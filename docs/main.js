@@ -123,4 +123,6 @@ if (!capture) {
     spot.set(e.clientX / innerWidth * 2 - 1, 1 - e.clientY / innerHeight * 2); let best = -1, near = 0.045; states.forEach((_, j) => { const mm = new THREE.Matrix4(); map.pick.getMatrixAt(j, mm); v.setFromMatrixPosition(mm).applyMatrix4(map.pick.matrixWorld).project(camera); const d = Math.hypot((v.x - spot.x) * innerWidth / innerHeight, v.y - spot.y); if (d < near) { near = d; best = j; } }); map.chosen = best; tip.hidden = best < 0;
     if (best >= 0) { const s = states[best]; tip.textContent = `${s.name}: ${pct(s.autopsy)} autopsied, ${x1(s.dissection)} dissections per 1,000`; tip.style.transform = `translate(${Math.min(e.clientX + 18, innerWidth - tip.offsetWidth - 12)}px, ${e.clientY + 18}px)`; } });
 }
+// The title stays until the first picture has been drawn.
+const cover = $('#open'); if (capture) cover.remove(); else requestAnimationFrame(() => requestAnimationFrame(() => { cover.className = 'gone'; setTimeout(() => cover.remove(), 1200); }));
 window.ready = true;

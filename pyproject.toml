@@ -35,7 +35,16 @@ include = ["src", "tests", "data", "results", "README.md", "LICENSE"]
 content-type = "text/markdown"
 fragments = [{ path = "README.md" }]
 
-# PyPI cannot resolve paths inside the repository, so they become full addresses there.
+# PyPI cannot draw Mermaid, serve large animations or resolve paths inside the repository,
+# so its page gets no diagram, still images and full addresses.
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = '(?s)```mermaid.*?```\n\n'
+replacement = ""
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = 'assets/(\w+)\.webp'
+replacement = 'assets/pypi/\1.jpg'
+
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
 pattern = '(src|srcset)="(assets/[^"]+)"'
 replacement = '\1="https://raw.githubusercontent.com/sharing-123/unautopsied/main/\2"'
