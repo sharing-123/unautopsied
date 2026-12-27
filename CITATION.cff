@@ -9,6 +9,7 @@ authors:
 repository-code: https://github.com/sharing-123/unautopsied
 url: https://sharing-123.github.io/unautopsied/
 license: MIT
+doi: 10.5281/zenodo.25680339
 version: 0.1.0
 date-released: 2026-12-27
 keywords: [autopsy, mortality, death certificate, aortic dissection, pulmonary embolism, emergency medicine]

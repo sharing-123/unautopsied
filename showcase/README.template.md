@@ -9,6 +9,8 @@
   <a href="https://colab.research.google.com/github/sharing-123/unautopsied/blob/main/unautopsied.ipynb"><img src="https://img.shields.io/badge/Open_in-Colab-e5a88a?style=for-the-badge&labelColor=0b1122&logo=googlecolab&logoColor=e5a88a" alt="Open the notebook in Colab"></a>
   <a href="https://github.com/sharing-123/unautopsied/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/sharing-123/unautopsied/ci.yml?style=for-the-badge&label=Tests&labelColor=0b1122&color=3d568f" alt="Tests"></a>
   <a href="https://osf.io/jmrk3"><img src="https://img.shields.io/badge/Registered-OSF_jmrk3-3d568f?style=for-the-badge&labelColor=0b1122" alt="Registered on OSF"></a>
+  <a href="https://pypi.org/project/unautopsied/"><img src="https://img.shields.io/pypi/v/unautopsied?style=for-the-badge&label=PyPI&labelColor=0b1122&color=3d568f" alt="Version on PyPI"></a>
+  <a href="https://doi.org/10.5281/zenodo.25680339"><img src="https://img.shields.io/badge/DOI-10.5281/zenodo.25680339-3d568f?style=for-the-badge&labelColor=0b1122" alt="DOI 10.5281/zenodo.25680339"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-3d568f?style=for-the-badge&labelColor=0b1122" alt="MIT licence"></a>
 </p>
 
@@ -164,7 +166,7 @@ The tests check the statistics against statsmodels and by hand, and recompute th
 
 ## Cite
 
-Rafi MA. unautopsied, a comparison of diagnoses recorded in deaths with and without autopsy. 2026. GitHub offers this entry under *Cite this repository*.
+Rafi MA. unautopsied, a comparison of diagnoses recorded in deaths with and without autopsy. Zenodo. 2026. [doi:10.5281/zenodo.25680339](https://doi.org/10.5281/zenodo.25680339). GitHub offers this entry under *Cite this repository*.
 
 The body and vessels come from the [HuBMAP Human Reference Atlas](https://humanatlas.io/3d-reference-library), CC BY 4.0, simplified and recoloured. The page uses [three.js](https://threejs.org/), [Marcellus](https://fonts.google.com/specimen/Marcellus) and [Figtree](https://fonts.google.com/specimen/Figtree). Code is under the [MIT licence](LICENSE).
 
