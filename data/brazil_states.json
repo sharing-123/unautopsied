@@ -1,0 +1,137 @@
+{
+ "11": {
+  "name": "Rondônia",
+  "lon": -63.9,
+  "lat": -10.9
+ },
+ "12": {
+  "name": "Acre",
+  "lon": -70.5,
+  "lat": -9.1
+ },
+ "13": {
+  "name": "Amazonas",
+  "lon": -64.7,
+  "lat": -4.2
+ },
+ "14": {
+  "name": "Roraima",
+  "lon": -61.4,
+  "lat": 2.1
+ },
+ "15": {
+  "name": "Pará",
+  "lon": -52.5,
+  "lat": -4.0
+ },
+ "16": {
+  "name": "Amapá",
+  "lon": -51.9,
+  "lat": 1.4
+ },
+ "17": {
+  "name": "Tocantins",
+  "lon": -48.3,
+  "lat": -10.1
+ },
+ "21": {
+  "name": "Maranhão",
+  "lon": -45.3,
+  "lat": -5.1
+ },
+ "22": {
+  "name": "Piauí",
+  "lon": -42.7,
+  "lat": -7.4
+ },
+ "23": {
+  "name": "Ceará",
+  "lon": -39.6,
+  "lat": -5.2
+ },
+ "24": {
+  "name": "Rio Grande do Norte",
+  "lon": -36.6,
+  "lat": -5.8
+ },
+ "25": {
+  "name": "Paraíba",
+  "lon": -36.8,
+  "lat": -7.1
+ },
+ "26": {
+  "name": "Pernambuco",
+  "lon": -38.0,
+  "lat": -8.3
+ },
+ "27": {
+  "name": "Alagoas",
+  "lon": -36.6,
+  "lat": -9.5
+ },
+ "28": {
+  "name": "Sergipe",
+  "lon": -37.4,
+  "lat": -10.6
+ },
+ "29": {
+  "name": "Bahia",
+  "lon": -41.7,
+  "lat": -12.5
+ },
+ "31": {
+  "name": "Minas Gerais",
+  "lon": -44.7,
+  "lat": -18.5
+ },
+ "32": {
+  "name": "Espírito Santo",
+  "lon": -40.7,
+  "lat": -19.6
+ },
+ "33": {
+  "name": "Rio de Janeiro",
+  "lon": -42.7,
+  "lat": -22.2
+ },
+ "35": {
+  "name": "São Paulo",
+  "lon": -48.7,
+  "lat": -22.3
+ },
+ "41": {
+  "name": "Paraná",
+  "lon": -51.6,
+  "lat": -24.6
+ },
+ "42": {
+  "name": "Santa Catarina",
+  "lon": -50.5,
+  "lat": -27.2
+ },
+ "43": {
+  "name": "Rio Grande do Sul",
+  "lon": -53.3,
+  "lat": -29.7
+ },
+ "50": {
+  "name": "Mato Grosso do Sul",
+  "lon": -54.8,
+  "lat": -20.3
+ },
+ "51": {
+  "name": "Mato Grosso",
+  "lon": -55.9,
+  "lat": -13.0
+ },
+ "52": {
+  "name": "Goiás",
+  "lon": -49.6,
+  "lat": -16.0
+ },
+ "53": {
+  "name": "Distrito Federal",
+  "lon": -47.8,
+  "lat": -15.8
+ }
+}

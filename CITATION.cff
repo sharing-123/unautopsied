@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: If you use this software or these tables, please cite the work below.
+title: "unautopsied: diagnoses recorded in deaths with and without autopsy"
+type: software
+authors:
+  - family-names: Rafi
+    given-names: Muhammad Allam
+    orcid: https://orcid.org/0009-0000-3771-4486
+repository-code: https://github.com/sharing-123/unautopsied
+url: https://sharing-123.github.io/unautopsied/
+license: MIT
+version: 0.1.0
+date-released: 2026-12-27
+keywords: [autopsy, mortality, death certificate, aortic dissection, pulmonary embolism, emergency medicine]
