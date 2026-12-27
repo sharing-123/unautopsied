@@ -166,7 +166,7 @@ The tests check the statistics against statsmodels and by hand, and recompute th
 
 ## Cite
 
-Rafi MA. unautopsied, a comparison of diagnoses recorded in deaths with and without autopsy. Zenodo. 2026. [doi:10.5281/zenodo.25680339](https://doi.org/10.5281/zenodo.25680339). GitHub offers this entry under *Cite this repository*.
+Liastuti LD, Rafi MA, Suwana AG. unautopsied, a comparison of diagnoses recorded in deaths with and without autopsy. Zenodo. 2026. [doi:10.5281/zenodo.25680339](https://doi.org/10.5281/zenodo.25680339). GitHub offers this entry under *Cite this repository*.
 
 The body and vessels come from the [HuBMAP Human Reference Atlas](https://humanatlas.io/3d-reference-library), CC BY 4.0, simplified and recoloured. The page uses [three.js](https://threejs.org/), [Marcellus](https://fonts.google.com/specimen/Marcellus) and [Figtree](https://fonts.google.com/specimen/Figtree). Code is under the [MIT licence](LICENSE).
 
