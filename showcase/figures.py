@@ -62,8 +62,8 @@ def forest(theme, c):
         body += text(365, y + 6, name, 18, c["text"], anchor="end", extra='font-weight="600"' if not i else "")
         for r, hue, dy, tx in ((US["ratios"][k], "copper", -9, 905), (BR["ratios"][k], "silver", 9, 1055)):
             low, high = max(r["low"], 0.15), min(r["high"], 30)
-            body += f'<path d="M{x(low):.1f} {y + dy}H{x(high):.1f}" stroke="{c[hue]}" stroke-width="3" stroke-linecap="round"/><circle cx="{x(r["rr"]):.1f}" cy="{y + dy}" r="7" fill="{c[hue]}"/>'
-            body += text(tx, y + 6, f"{r['rr']:.2f} ({r['low']:.1f}–{r['high']:.1f})", 15, c["text"])
+            body += f'<path d="M{x(low):.2f} {y + dy}H{x(high):.2f}" stroke="{c[hue]}" stroke-width="3" stroke-linecap="round"/><circle cx="{x(r["rr"]):.2f}" cy="{y + dy}" r="7" fill="{c[hue]}"/>'
+            body += text(tx, y + 6, f"{r['rr']:.2f} ({r['low']:.2f}–{r['high']:.2f})", 15, c["text"])
     body += text(
         600,
         462,

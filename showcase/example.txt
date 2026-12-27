@@ -1,0 +1,6 @@
+I710 in 19,421 deaths, 33.3% autopsied, status unknown in 9,737
+  recorded after autopsy          186  2.83% standardised
+  recorded without autopsy         31  0.24%
+  risk ratio 11.29 (95% CI 7.67 to 16.62), E-value 22.1
+  possibly unrecorded without autopsy, from 0 up to 335
+  nothing is missing if the autopsied truly had it 11.8 times as often

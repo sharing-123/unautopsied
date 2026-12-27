@@ -74,13 +74,13 @@ export const after = ({ evidence }) => sky(evidence.us, true);
 export function years({ evidence }) {
   const g = new THREE.Group(), Y = evidence.us.yearly, n = Y.length, top = Math.max(...Y.map(y => y[1])), share = Y.map(y => y[2] / y[1]), high = Math.max(...share);
   const frames = Y.map(([year, deaths], i) => {
-    const f = new THREE.Group(), w = 2.5 * deaths / top + 0.55, h = 2.1, t = 0.05, m = silver({ roughness: 0.3 });
+    const f = new THREE.Group(), w = 1.75 * deaths / top + 0.5, h = 2.1, t = 0.05, m = silver({ roughness: 0.3 });
     f.add(mesh(new THREE.BoxGeometry(t, h * 2, 0.12), m, V(-w, 0)), mesh(new THREE.BoxGeometry(t, h * 2, 0.12), m, V(w, 0)), mesh(new THREE.BoxGeometry(w * 2 + t, t, 0.12), m, V(0, h)));
     const len = h * 1.9 * share[i] / high, light = lamp(0xe2a27f, 1.3); [-1, 1].forEach(s => { const b = mesh(new THREE.BoxGeometry(0.035, len, 0.035), light, V(s * (w - 0.1), -h + len / 2 + 0.05), false); f.add(b); });
     f.position.set(0, 0, 2.6 - i * (n > 1 ? 30 / n : 0)); g.add(f); return { f, light, w };
   }); g.rotation.y = 0.17;
   const a = Y[0], b = Y[n - 1], tags = [{ text: `${a[0]}`, cls: 'silver big', at: V(-frames[0].w + 0.45, 2.42, 2.6), show: hold }, { text: `${b[0]}`, cls: 'silver', at: V(0, 0.4, 3.2 - 30), show: hold }, { text: `${Math.round(100 * share[0])}% autopsied`, cls: 'copper', at: V(frames[0].w - 0.7, 2.4, 2.6), show: hold }];
-  return { group: g, tags, z: 9.4, floor: 1, portal: V(-2.0, 0, -11.5), update(u) { frames.forEach(({ light }, i) => { light.emissiveIntensity = 0.75 + 1.1 * Math.pow(0.5 + 0.5 * Math.cos((u - i / n) * TAU), 6); }); } };
+  return { group: g, tags, z: 10.2, floor: 1, portal: V(-2.0, 0, -11.5), update(u) { frames.forEach(({ light }, i) => { light.emissiveIntensity = 0.75 + 1.1 * Math.pow(0.5 + 0.5 * Math.cos((u - i / n) * TAU), 6); }); } };
 }
 
 // ------------------------------------------------ the body, drawn as light
@@ -144,7 +144,7 @@ export function thousand({ evidence }) {
   const g = new THREE.Group(), [p1, p0] = evidence.us.per_1000, X = 1.75, TOP = 2.25, cols = [[p1, -X, COPPER], [p0, X, SILVER]];
   const dots = many(2000, new THREE.SphereGeometry(0.026, 10, 8), phys({ color: 0xffffff, roughness: 0.4, metalness: 0.4 }), false), high = Math.round(p1) + Math.round(p0), up = many(high, new THREE.SphereGeometry(0.098, 36, 26), bead()); g.add(dots, up);
   cols.forEach(([, x], i) => { g.add(mesh(new THREE.CylinderGeometry(0.62, 0.62, TOP - FLOOR - 0.35, 96, 1, true), glass({ thickness: 0.25, side: THREE.DoubleSide, ior: 1.32 }), V(x, (TOP + FLOOR) / 2 - 0.1), false), flat(0.62, 0.02, V(x, TOP - 0.28), i ? silver() : copper()), flat(0.62, 0.025, V(x, FLOOR + 0.08), i ? silver() : copper()), flat(1.62, 0.012, V(x, FLOOR + 0.03), i ? silver() : copper())); });
-  const big = cols.map(([v, x], i) => { const m = numeral(v < 10 ? v.toFixed(1) : String(Math.round(v)), 0.98, i ? silver() : copper()); m.position.set(x, TOP + 0.02, 0); g.add(m); return m; }), p = V(0, 0);
+  const big = cols.map(([v, x], i) => { const m = numeral(v.toFixed(1), 0.86, i ? silver() : copper()); m.position.set(x, TOP + 0.02, 0); g.add(m); return m; }), p = V(0, 0);
   for (let i = 0; i < 2000; i++) { const c = i < 1000 ? 0 : 1, k = i % 1000, r = 0.66 + 0.92 * Math.sqrt(k / 1000), a = k * 2.39996; dots.put(i, p.set(cols[c][1] + Math.cos(a) * r, FLOOR + 0.05, Math.sin(a) * r), 1, NIGHT.clone().lerp(SLATE, 0.6 + 0.4 * hash(i))); } dots.done();
   const tags = [{ text: 'per 1,000 autopsied', cls: 'copper', at: V(-X, FLOOR - 0.12, 1.75), show: hold }, { text: 'per 1,000 not autopsied', cls: 'silver', at: V(X, FLOOR - 0.12, 1.75), show: hold }];
   return { group: g, tags, z: 10.6, floor: 1, portal: V(0, 0.2, -0.4), update(u) {
