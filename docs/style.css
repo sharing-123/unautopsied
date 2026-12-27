@@ -26,7 +26,7 @@ h2 { font: 400 clamp(29px, 3.5vw, 62px)/1.08 Marcellus, serif; letter-spacing: -
 #rail i { width: 18px; height: 1px; background: var(--muted); transition: 0.3s; } #rail .on i { width: 32px; height: 2px; background: var(--copper); }
 #rail span { font-size: 14px; color: var(--silver); opacity: 0; transition: opacity 0.25s; } #rail button:hover span, #rail button:focus-visible span { opacity: 1; }
 footer { position: fixed; left: 56px; bottom: 28px; z-index: 3; font-size: 13px; color: #7f8dab; } footer a { color: inherit; } footer[hidden] { display: none; }
-.plain, body.plain #panel { position: static; width: auto; max-width: 40em; margin: 12vh auto; padding: 0 24px; } body.plain #panel section { margin-bottom: 64px; } body.plain #gl, body.plain #scroll { display: none; }
+.plain, body.plain #panel { position: static; width: auto; max-width: 40em; margin: 12vh auto; padding: 0 24px; } body.plain #panel section { margin-bottom: 64px; } body.plain #gl, body.plain #scroll, body.plain #panel::before { display: none; } body.plain header { position: absolute; }
 body.banner header, body.banner footer, body.banner #rail { display: none; }
 body.banner #panel::before { inset: 14% 12%; background: radial-gradient(closest-side, #070b16f2 25%, #070b1600); } body.banner #panel { inset: 0; width: 100%; align-items: center; text-align: center; justify-content: center; }
 body.banner h1 { font: 400 128px/1 Marcellus, serif; letter-spacing: 0.01em; margin: 0 0 14px; text-shadow: 0 0 40px #070b16, 0 0 90px #070b16; } body.banner #panel p { max-width: none; font-size: 25px; margin: 0; color: #dbe3f2; text-shadow: 0 0 16px #070b16, 0 0 30px #070b16; }

@@ -1,12 +1,12 @@
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling", "hatch-fancy-pypi-readme"]
 build-backend = "hatchling.build"
 
 [project]
 name = "unautopsied"
 version = "0.1.0"
 description = "Compare how often a diagnosis is recorded in deaths with and without autopsy, and how many may be missing"
-readme = "README.md"
+dynamic = ["readme"]
 requires-python = ">=3.11"
 license = "MIT"
 authors = [{ name = "Muhammad Allam Rafi" }]
@@ -29,7 +29,20 @@ Homepage = "https://sharing-123.github.io/unautopsied/"
 Source = "https://github.com/sharing-123/unautopsied"
 
 [tool.hatch.build.targets.sdist]
-include = ["src", "tests", "README.md", "LICENSE"]
+include = ["src", "tests", "data", "results", "README.md", "LICENSE"]
+
+[tool.hatch.metadata.hooks.fancy-pypi-readme]
+content-type = "text/markdown"
+fragments = [{ path = "README.md" }]
+
+# PyPI cannot resolve paths inside the repository, so they become full addresses there.
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = '(src|srcset)="(assets/[^"]+)"'
+replacement = '\1="https://raw.githubusercontent.com/sharing-123/unautopsied/main/\2"'
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = '(href="|\]\()(?!https?:|#|mailto:)([^")]+)'
+replacement = '\1https://github.com/sharing-123/unautopsied/blob/main/\2'
 
 [tool.ruff]
 line-length = 130

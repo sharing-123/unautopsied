@@ -94,7 +94,7 @@ function draw(s, us, label = 1, shift, dolly = 1) {
 }
 const panel = $('#panel'); let shown = '';
 function write(html, cls, opacity = 1, foot = false) { if (html !== shown) { panel.innerHTML = html; shown = html; } panel.className = cls; panel.style.opacity = opacity; panel.style.visibility = opacity < 0.05 ? 'hidden' : 'visible'; $('footer').hidden = !foot; }
-function travel(s, us) { const i = Math.round(s); draw(s, us); write(CHAPTERS[i].html, i % 2 ? 'right' : 'left', 1 - ease(Math.abs(s - i), 0.05, 0.28), CHAPTERS[i].id === 'body'); }
+function travel(s, us) { const i = Math.round(s); draw(s, us); write(CHAPTERS[i].html, i % 2 ? 'right' : 'left', 1 - ease(Math.abs(s - i), 0.05, 0.28), CHAPTERS[i].id === 'body'); if (CHAPTERS[i].id === 'ceiling') { set(stands[i].now); panel.querySelector('input').value = stands[i].now; } }
 // Linger at each scene, then sink into the next.
 const pace = t => { const x = t * (CHAPTERS.length - 1), i = Math.min(CHAPTERS.length - 2, Math.floor(x)), f = THREE.MathUtils.clamp((x - i - 0.3) / 0.7, 0, 1); return i + f * f * (3 - 2 * f); };
 
