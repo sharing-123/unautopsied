@@ -2,7 +2,7 @@
   "title": "unautopsied: diagnoses recorded in deaths with and without autopsy",
   "upload_type": "software",
   "description": "A Python package, national tables of deaths by autopsy status in the United States and Brazil (2003 to 2024) and an interactive presentation. They show how much more often aortic dissection and pulmonary embolism are recorded when a death in the emergency department is autopsied.",
-  "creators": [{"name": "Rafi, Muhammad Allam", "orcid": "0009-0000-3771-4486"}],
+  "creators": [{"name": "Liastuti, Lies Dina", "orcid": "0000-0002-0489-3665"}, {"name": "Rafi, Muhammad Allam", "orcid": "0009-0000-3771-4486"}, {"name": "Suwana, Averina Geffanie", "orcid": "0000-0002-8514-7196"}],
   "license": "mit",
   "access_right": "open",
   "keywords": ["autopsy", "mortality", "death certificate", "aortic dissection", "pulmonary embolism", "emergency medicine"],
