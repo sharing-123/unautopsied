@@ -15,7 +15,7 @@ for char in "0123456789.,%x×":
     pen = DecomposingRecordingPen(glyphs)
     glyphs[names[ord(char)]].draw(pen)
     value = []
-    for op, args in pen.value:  # a TrueType curve may leave out the points between its handles
+    for op, args in pen.value:
         if op == "qCurveTo" and len(args) > 2:
             for a, b in pairwise(args[:-1]):
                 value.append((op, (a, ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2))))

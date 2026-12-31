@@ -21,7 +21,7 @@ tools = {
 
 def fill(match):
     inside = match[1]
-    return str(eval(f"f{'{' + inside + '}'!r}", tools))  # the template is part of this repository
+    return str(eval(f"f{'{' + inside + '}'!r}", tools))
 
 
 template = (ROOT / "showcase" / "README.template.md").read_text(encoding="utf8")

@@ -17,7 +17,7 @@ out.mkdir(exist_ok=True)
 for path in sorted(record.ASSETS.glob("*.webp")):
     clip = Image.open(path)
     frames = []
-    for share in (0.15, 0.3, 0.45, 0.6, 0.75, 0.9):  # the frame with the strongest contrast
+    for share in (0.15, 0.3, 0.45, 0.6, 0.75, 0.9):
         clip.seek(int(clip.n_frames * share))
         frame = clip.convert("RGB")
         frames.append((ImageStat.Stat(frame.convert("L")).stddev[0], frame))
